@@ -15,8 +15,8 @@ describe('AppController', () => {
   });
 
   describe('root', () => {
-    it('should return "Hello World!"', () => {
-      expect(appController.getHello()).toBe('Hello World!');
+    it('returns the environment the app runs in (Jest runs with NODE_ENV=test)', () => {
+      expect(appController.getHello()).toBe('test');
     });
   });
 });

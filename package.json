@@ -1,8 +1,8 @@
 {
-  "name": "gregymoney",
+  "name": "nestjs-docker",
   "version": "0.0.1",
   "description": "",
-  "author": "Gregy Money",
+  "author": "Julio Telles",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {
