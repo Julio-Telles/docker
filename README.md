@@ -1,6 +1,6 @@
 # NestJS in Docker
 
-A small NestJS 10 API packaged as a production Docker image: a multi-stage build on Node 24 (Alpine) that ships only the compiled app and its production dependencies, and runs as a non-root user.
+A small NestJS 11 API packaged as a production Docker image: a multi-stage build on Node 24 (Alpine) that ships only the compiled app and its production dependencies, and runs as a non-root user.
 
 Its one endpoint returns the environment the app runs in (`NODE_ENV`), which shows the container's configuration reaching the app through `@nestjs/config`.
 
@@ -33,8 +33,11 @@ npm run start:dev   # watch mode on http://localhost:3000
 ```bash
 npm test            # unit test
 npm run test:e2e    # end-to-end test of GET /
+npm run lint        # ESLint 9 + Prettier
 ```
+
+`npm audit` reports no known vulnerabilities; `overrides` in `package.json` pins patched `glob` and `minimatch` releases for the build and test tools.
 
 ## Stack
 
-NestJS 10 · TypeScript · @nestjs/config · Jest · Supertest · Docker (Node 24 Alpine)
+NestJS 11 · TypeScript · @nestjs/config · Jest · Supertest · ESLint 9 · Docker (Node 24 Alpine)
